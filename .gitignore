@@ -1,6 +1,8 @@
 node_modules
 dist
-# separate project, not part of the game
+# separate projects, not part of Halo Drift
 seri/
+looplight/
+lane-bandit/
 # local editor / agent settings
 .claude/
